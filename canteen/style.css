@@ -1,0 +1,241 @@
+/* General Body and Container Styles */
+body {
+    font-family: Arial, sans-serif;
+    background-image: url('adminbg.jpg'); 
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    margin: 0;
+    padding: 0;
+    padding-bottom: 100px; /* Space for the bottom bar */
+}
+
+.container {
+    width: 90%;
+    margin: 50px auto;
+    background-color: #ffffff; /* Slightly transparent white */
+    opacity: 0.95; /* Adjust opacity for a subtle effect */
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+h2 {
+    text-align: center;
+    color: #131617;
+    margin-bottom: 25px;
+}
+
+.message {
+    text-align: center;
+    font-weight: bold;
+    margin: 15px auto;
+    padding: 10px;
+    border-radius: 8px;
+    max-width: 80%;
+}
+
+/* Table Styles */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #ddd;
+    text-align: center;
+    vertical-align: middle;
+}
+
+th {
+    background-color: #1D2539;
+    color: white;
+}
+
+td img {
+    max-height: 50px;
+    max-width: 70px;
+    object-fit: contain;
+    border-radius: 6px;
+}
+
+/* Button Styles */
+.btn {
+    padding: 8px 12px;
+    border-radius: 6px;
+    color: #fff;
+    background-color: #1D2539;
+    text-decoration: none;
+    font-size: 14px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+}
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.edit-btn { background-color: #1D2539; }
+.delete-btn { background-color: #FE3B32; }
+
+/* Form Styles */
+.form-section {
+    background: #fdfdfd;
+    padding: 25px;
+    border-radius: 8px;
+    margin-top: 20px;
+    border: 1px solid #eee;
+}
+.form-section label {
+    display: block;
+    color: #333;
+    font-weight: bold;
+    margin-bottom: 5px;
+    margin-top: 15px;
+}
+.form-section input[type="text"],
+.form-section input[type="number"],
+.form-section select {
+    width: calc(100% - 24px);
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    background-color: #f9f9f9;
+}
+.form-section input[type="submit"] {
+    margin-top: 20px;
+    width: auto;
+    padding: 12px 25px;
+    font-size: 16px;
+    background-color: #1D2539;
+    color: white;
+}
+.form-section .checkbox-label {
+    display: inline-block;
+    margin-left: 5px;
+    font-weight: normal;
+}
+
+/* Styling for the Search Form */
+.search-form {
+    margin-bottom: 30px; /* Adds space below the search bar */
+    text-align: center;
+}
+
+.search-form input[type="text"] {
+    padding: 10px 15px;
+    width: 300px; /* Or adjust to your preference */
+    /* Using theme-consistent colors */
+    border: 1px solid rgb(227, 25, 25)272; 
+    border-radius: 20px; /* Creates the pill shape */
+    font-size: 16px;
+    background-color: #f9f9f9;
+    color: #333; /* Darker text for readability */
+    vertical-align: middle; /* Aligns input and button nicely */
+    transition: all 0.2s ease-in-out;
+}
+
+/* Style for the placeholder text */
+.search-form input[type="text"]::placeholder {
+    color: #0b0d34;
+}
+
+.search-form input[type="text"]:focus {
+    outline: none;
+    /* Adds a blue glow that matches your theme */
+    box-shadow: 0 0 5px rgba(29, 37, 57, 0.5); 
+    border-color: #1D2539;
+}
+
+/* --- ADD THIS PART --- */
+/* Styling for the Search Button */
+.search-form input[type="submit"] {
+    padding: 10px 20px;
+    border-radius: 20px; /* Matches the input field's rounding */
+    color: #fff;
+    background-color: #1D2539; /* Same dark blue as your other buttons */
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    margin-left: 8px; /* Space between input and button */
+    vertical-align: middle;
+    transition: all 0.2s ease-in-out;
+}
+
+.search-form input[type="submit"]:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+/* Fixed Bottom Bar */
+.fixed-bottom-bar {
+    position: fixed;
+    bottom: 2%;
+    left: 5%;
+    border-radius: 20px;
+    width: 90%;
+    background-color: #1D2539;
+    padding: 15px 0;
+    text-align: center;
+    box-shadow: 0 -2px 10px rgba(0,0,0,0.2);
+    z-index: 1000;
+}
+.fixed-bottom-bar a {
+    padding: 10px 20px;
+    background-color: #FE3B32;
+    color: white;
+    text-decoration: none;
+    border-radius: 12px;
+    font-weight: bold;
+    margin: 0 10px;
+    transition: background-color 0.3s ease;
+}
+.fixed-bottom-bar a:hover {
+    background-color: #c82333;
+}
+.back-btn {
+    display: inline-block; /* Allows for margin */
+    margin-bottom: 25px; /* Creates space between the button and the title */
+    background-color: #041f36; /* A neutral grey color */
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.back-btn:hover {
+    background-color: #071926; /* A darker grey on hover */
+    transform: translateY(-2px); /* Same hover effect as other buttons */
+    box-shadow: 0 2px 5px rgba(255, 255, 255);
+}
+/* Styling for the Clear Search Button */
+.search-box {
+    position: relative;
+    display: inline-block; /* Keeps elements contained */
+    vertical-align: middle;
+}
+
+/* Adjust search input to make space for the '×' button */
+.search-form input[type="text"] {
+    padding-right: 35px; /* Adds space on the right inside the input */
+}
+
+.clear-search-btn {
+    position: absolute;
+    right: 12px; /* Position inside the search box */
+    top: 50%;
+    transform: translateY(-50%);
+    
+    color: #666;
+    font-size: 22px;
+    font-weight: bold;
+    text-decoration: none;
+    line-height: 1;
+    transition: color 0.2s ease;
+}
+
+.clear-search-btn:hover {
+    color: #FE3B32; /* Red color on hover */
+}
